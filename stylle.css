@@ -1,0 +1,677 @@
+/* =========================
+   1. GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ffe8ff,
+        #ffe8ff,
+        #ffe4f4
+    );
+    color: #56364f;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ img{
+    background-color: palevioletred;
+ }
+
+/* =========================
+   2. NAVIGATION BAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 7%;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 20px rgba(255, 105, 180, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ef639c;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #ff69b4;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.login-btn,
+.signup-btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.login-btn {
+    border: 2px solid #ff69b4;
+    color: #e94b91;
+}
+
+.signup-btn {
+    background: #ff69b4;
+    color: rgb(255, 255, 255);
+}
+
+.login-btn:hover {
+    background: #ca80a2;
+}
+
+.signup-btn:hover {
+    background: #e94b91;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #f15b9d;
+}
+
+.hero-content p {
+    font-size: 17px;
+    color: #765d70;
+    margin-bottom: 35px;
+}
+
+.get-started {
+    display: inline-block;
+    padding: 15px 35px;
+    background: linear-gradient(
+        135deg,
+        #ff69b4,
+        #ff91ba
+    );
+    color: white;
+    border-radius: 35px;
+    font-weight: bold;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.25);
+    transition: 0.3s ease;
+}
+
+.get-started:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(255, 105, 180, 0.4);
+}
+
+
+/* =========================
+   4. CUTE CHARACTER SECTION
+========================= */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cute-characters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 280px;
+    width: min(100%, 420px);
+    padding: 25px;
+    text-align: center;
+    font-size: clamp(45px, 6vw, 85px);
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #ffffff,
+        #ffd6e9,
+        #eedcff
+    );
+    box-shadow: 0 15px 50px rgba(245, 113, 178, 0.2);
+    animation: floating 3s ease-in-out infinite;
+}
+
+
+/* =========================
+   5. FEATURES SECTION
+========================= */
+
+.features {
+    padding: 90px 8%;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.features h2 {
+    font-size: 38px;
+    color: #ed5d9e;
+    margin-bottom: 15px;
+}
+
+.features > p {
+    color: #765d70;
+    margin-bottom: 45px;
+    font-size: 16px;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 35px 25px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(224, 114, 170, 0.1);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(224, 114, 170, 0.22);
+}
+
+.feature-card h3 {
+    color: #e75b98;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #765d70;
+    font-size: 15px;
+}
+
+
+/* =========================
+   6. ABOUT SECTION
+========================= */
+
+.about {
+    padding: 100px 8%;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #ffe6f0,
+        #eee2ff
+    );
+}
+
+.about h2 {
+    color: #e75b98;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #765d70;
+}
+
+
+/* =========================
+   7. JOIN SECTION
+========================= */
+
+.join {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.join h2 {
+    font-size: 36px;
+    color: #e75b98;
+    margin-bottom: 20px;
+}
+
+.join p {
+    font-size: 17px;
+    color: #765d70;
+}
+
+
+/* =========================
+   8. FOOTER
+========================= */
+
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #f8c8dc;
+    color: #794966;
+    font-weight: bold;
+}
+
+
+/* =========================
+   9. ANIMATIONS
+========================= */
+
+@keyframes floating {
+    0% {
+        transform : translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   10. TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================
+   11. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .cute-characters {
+        min-height: 220px;
+        font-size: 45px;
+    }
+
+    .features {
+        padding: 65px 6%;
+    }
+
+    .features h2,
+    .about h2,
+    .join h2 {
+        font-size: 28px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .join {
+        padding: 70px 6%;
+    }
+
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .cute-characters,
+    .hero-content {
+        animation: none;
+    }
+
+    .feature-card,
+    .get-started,
+    .signup-btn {
+        transition: none;
+    }
+}
+/* =========================
+   JAVASCRIPT ANIMATIONS
+========================= */
+
+
+/* Floating Hearts */
+
+.heart-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -40px;
+    opacity: 0.8;
+    animation: heartFloat linear forwards;
+}
+
+@keyframes heartFloat {
+
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+
+}
+
+
+/* Scroll Reveal Animation */
+
+.hidden-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.hidden-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hidden-card.show:hover {
+    transform: translateY(-10px);
+}
+
+
+/* Button Heart Effect */
+
+.click-heart {
+    position: fixed;
+    pointer-events: none;
+    font-size: 26px;
+    transform: translate(-50%, -50%);
+    animation: clickHeart 1s ease forwards;
+    z-index: 1000;
+}
+
+@keyframes clickHeart {
+
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -120px) scale(1.8);
+    }
+
+}
+
+
+/* Active Navigation */
+
+.active-link {
+    color: #ff69b4 !important;
+    border-bottom: 2px solid #ff69b4;
+}
+
+
+/* Keyboard Accessibility */
+
+.cute-characters:focus-visible {
+    outline: 3px solid #e94b91;
+    outline-offset: 6px;
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .floating-heart,
+    .click-heart {
+        animation: none;
+    }
+
+    .hidden-card {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
+
+.love-scene {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff0f5;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.couple {
+    position: relative;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.character {
+    font-size: 75px;
+    position: absolute;
+}
+
+.boy {
+    left: 15%;
+    animation: boyMove 5s infinite ease-in-out;
+}
+
+.girl {
+    right: 15%;
+    animation: girlMove 5s infinite ease-in-out;
+}
+
+.kiss {
+    position: absolute;
+    font-size: 30px;
+    opacity: 0;
+    animation: kiss 5s infinite;
+}
+
+.love-heart {
+    position: absolute;
+    top: 5px;
+    font-size: 30px;
+    animation: heart 2s infinite;
+}
+
+.love-text {
+    color: #e75480;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+@keyframes boyMove {
+    0%, 10% {
+        transform: translateX(0);
+    }
+    35%, 80% {
+        transform: translateX(75px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes girlMove {
+    0%, 10% {
+        transform: translateX(0);
+    }
+    35%, 80% {
+        transform: translateX(-75px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes kiss {
+    0%, 35%, 80%, 100% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    45%, 70% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+@keyframes heart {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-15px) scale(1.3);
+    }
+}
+
+#motionShakeDemo {
+    padding: 12px;
+    border: 2px solid pink;
+    border-radius: 10px;
+}
+
+.animation-shake {
+    animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+}

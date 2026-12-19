@@ -1,0 +1,207 @@
+/* PARTNER CONNECTION */
+
+.partner-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.partner-section h2 {
+    color: #e75498;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.partner-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+.partner-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(231, 84, 152, 0.12);
+}
+
+.partner-card h3 {
+    color: #dc4991;
+    margin-bottom: 18px;
+}
+
+.partner-card p {
+    margin-bottom: 20px;
+}
+
+.partner-card input {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 1px solid #e9a2ca;
+    border-radius: 12px;
+}
+
+.partner-card button {
+    padding: 13px 22px;
+    background: #e75498;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+    margin: 10px 5px;
+}
+
+.partner-card button:hover {
+    background: #c83d7f;
+}
+
+.partner-card button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#inviteCode {
+    font-weight: bold;
+    overflow-wrap: anywhere;
+    color: #9d2865;
+}
+
+#partnerMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .partner-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================
+   SHARED COUPLES SECTION
+========================= */
+
+.couple-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.couple-section h2 {
+    color: #e75498;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.couple-card {
+    background: white;
+
+    max-width: 550px;
+
+    margin: 35px auto;
+
+    padding: 40px 25px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(231, 84, 152, 0.15);
+}
+
+.couple-characters {
+    font-size: 65px;
+    margin-bottom: 25px;
+    animation: coupleFloat 3s ease-in-out infinite;
+}
+
+.couple-card h3 {
+    color: #e75498;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.couple-card p {
+    margin-bottom: 18px;
+    color: #765d70;
+}
+
+.couple-card label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.couple-card input {
+    width: 100%;
+    padding: 15px;
+
+    border: 1px solid #e9a2ca;
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+}
+
+.couple-card button {
+    padding: 14px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #e75498,
+        #bf67cb
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 25px;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    margin: 8px 5px;
+}
+
+.couple-card button:hover {
+    opacity: 0.9;
+}
+
+.couple-card button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#coupleMessage {
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+#connectedCouple {
+    background: #fff0f7;
+}
+
+#connectedCouple[hidden] {
+    display: none;
+}
+
+@keyframes coupleFloat {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 600px) {
+    .couple-section h2 {
+        font-size: 28px;
+    }
+
+    .couple-card {
+        padding: 30px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .couple-characters {
+        animation: none;
+    }
+}

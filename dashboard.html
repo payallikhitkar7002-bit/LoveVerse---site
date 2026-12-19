@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>LoveVerse Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(
+                135deg,
+                #ffe4ef,
+                #f3e5ff
+            );
+            text-align: center;
+            min-height: 100vh;
+            color: #56364f;
+        }
+
+        .dashboard {
+            padding: 80px 20px;
+        }
+
+        h1 {
+            color: #e75498;
+            font-size: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 450px;
+            margin: 30px auto;
+            box-shadow: 0 10px 30px #e7b5d2;
+        }
+
+        a {
+            color: #b73576;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <main class="dashboard" id="dashboard" hidden>
+
+        <h1>Welcome to LoveVerse 💖</h1>
+
+        <div class="card">
+
+            <h2>Hello, <span id="username">Friend</span>! 🐰</h2>
+
+            <p>Your little universe of love begins here.</p>
+
+            <p>💕 💗 💕</p>
+
+            <a href="inddex.html">Back to Home</a>
+
+            <p>
+                <button id="logoutBtn" type="button">
+                    Logout
+                </button>
+            </p>
+
+        </div>
+
+    </main>
+    <section class="partner-section">
+
+        <h2>💑 Connect With Your Partner</h2>
+    
+        <p>
+            Your little universe is better together 💖
+        </p>
+    
+        <div class="partner-container">
+    
+            <!-- Generate Invitation -->
+    
+            <div class="partner-card">
+    
+                <h3>💌 Invite Your Partner</h3>
+    
+                <p>
+                    Generate a code and share it privately
+                    with your partner.
+                </p>
+    
+                <button id="generateInvite" type="button">
+                    Generate Invitation 💕
+                </button>
+    
+                <p id="inviteCode"></p>
+    
+                <button id="copyInvite" type="button" hidden>
+                    Copy Code
+                </button>
+    
+            </div>
+    
+            <!-- Accept Invitation -->
+    
+            <div class="partner-card">
+    
+                <h3>💖 Join Your Partner</h3>
+    
+                <p>
+                    Enter the invitation code
+                    shared by your partner.
+                </p>
+    
+                <label for="partnerCode">
+                    Invitation code
+                </label>
+    
+                <input
+                    type="text"
+                    id="partnerCode"
+                    placeholder="Enter invitation code"
+                    autocomplete="off"
+                >
+    
+                <input
+                type="text"
+                id="motionShakeDemo"
+                value="Not quite right"
+            >
+
+                <button id="connectPartner" type="button">
+                    Accept Invitation 💗
+                </button>
+                
+            </div>
+    
+        </div>
+    
+        <p id="partnerMessage"
+           role="status"
+           aria-live="polite"></p>
+    
+    </section>
+
+    <p id="loading">Checking your session...</p>
+
+    <script type="module" src="dashboard.js"></script>
+    <script type="module" src="partner.js"></script>
+    <script type="module" src="dashboard.js"></script>
+
+<script type="module" src="partner.js"></script>
+
+<script type="module" src="couple.js"></script>
+</body>
+</html>
